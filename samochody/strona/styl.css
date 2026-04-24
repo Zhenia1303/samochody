@@ -1,0 +1,58 @@
+* {
+    text-align: center;
+    font-family: Helvetica;
+}
+
+header{
+    color: white;
+    padding: 2px;
+    background-color: darkgreen;
+}
+
+nav{
+    color: white;
+    padding: 2px;
+    background-color: forestgreen;
+}
+
+footer {
+    color: white;
+    padding: 2px;
+    background-color: darkgreen;
+}
+
+section {
+    background-color: lightgreen;
+    width: 33.3%;
+    height: 550px;
+    padding-top: 10px;
+    overflow-y: auto;
+}
+
+#left, #mid, #right {
+    float: left;
+}
+
+h2 {
+    width: 33%;
+    display: inline-block;
+}
+
+table, tr, th, td {
+    border: 1px darkgreen solid;
+}
+
+table {
+    width: 90%;
+    border-collapse: collapse;
+}
+
+.cars {
+    width: 95%;
+    border-radius: 8px;
+}
+
+.left-table:hover{
+    background-color: forestgreen;
+}
+

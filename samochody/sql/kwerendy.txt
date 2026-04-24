@@ -1,0 +1,4 @@
+SELECT marka, model, cena FROM pojazdy WHERE marka = "BM" ORDER BY cena DESC LIMIT 15;
+SELECT AVG(pojazdy.cena) AS "Średnia cena", MAX(pojazdy.cena) AS "Maksymalna cena" FROM pojazdy WHERE pojazdy.model = "meta";
+SELECT pojazdy.marka, pojazdy.model, pojazdy.cena, kolory.nazwa, kolory.doplata FROM pojazdy, kolory WHERE pojazdy.kolor = kolory.id AND pojazdy.model = "alfa";
+SELECT pojazdy.marka, pojazdy.model, pojazdy.cena FROM pojazdy GROUP BY pojazdy.id ORDER BY RAND() LIMIT 2;
